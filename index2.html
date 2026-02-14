@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Appu 💖</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 40px;
+  background: linear-gradient(135deg, #ffd6e8, #e6ccff, #ffe6f2);
+  font-family: 'Courier New', monospace;
+  text-align: center;
+  color: #4b2c5e;
+  overflow-x: hidden;
+}
+
+/* Card Design */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0px 0px 25px rgba(255,105,180,0.3);
+  animation: glow 3s infinite alternate, fadeIn 2s ease-in-out;
+  position: relative;
+  z-index: 2;
+}
+
+/* Glowing Animation */
+@keyframes glow {
+  from { box-shadow: 0 0 15px rgba(255,105,180,0.3); }
+  to { box-shadow: 0 0 35px rgba(255,105,180,0.7); }
+}
+
+/* Smooth Fade */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Heading Glow */
+h1 {
+  color: #ff4da6;
+  animation: textGlow 2s infinite alternate;
+}
+
+@keyframes textGlow {
+  from { text-shadow: 0 0 5px #ff99cc; }
+  to { text-shadow: 0 0 20px #ff3399; }
+}
+
+/* Code Styling */
+code {
+  background: #ffe6f2;
+  padding: 5px 10px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+/* Floating Hearts */
+.heart {
+  position: fixed;
+  font-size: 20px;
+  animation: float 6s linear infinite;
+  z-index: 1;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+/* Sparkles */
+.sparkle {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: white;
+  border-radius: 50%;
+  animation: twinkle 2s infinite alternate;
+  z-index: 1;
+}
+
+@keyframes twinkle {
+  from { opacity: 0.3; }
+  to { opacity: 1; }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Happy Birthday Bhavana (Appu) 💖🎂</h1>
+
+<p>
+6 years ago, life executed a beautiful command:<br>
+<code>bestFriend = "Appu";</code> ✨
+</p>
+
+<p>
+In these 6 years, we learned life lessons,<br>
+understood what life truly means,<br>
+and created countless happy memories together 💕
+</p>
+
+<p>
+if happy or sad Appu is always there for me <br>
+ <br>
+</p>
+
+<p>
+You are not just my best friend…<br>
+You are my second mom, my father,<br>
+my forever support system 🤍
+</p>
+
+<p>
+Even if I hurt you sometimes,<br>
+you never hurt me back…<br>
+That’s your pure heart 🥹
+</p>
+
+<p>
+Remember walking to school<br>
+holding hands? 👭<br>
+Maybe life won’t repeat those moments,<br>
+but my heart replays them every day.
+</p>
+
+<p>
+Appu, I miss you more than you know…<br>
+I love you more than words can compile 💞
+</p>
+
+<p>
+ 
+There is one thing I need to say sorry for…<br>
+I hide something from you.<br>
+But I promise, at the right time,<br>
+I will come to you, hug you tightly,<br>
+and tell you everything.<br>
+I hope you understand me 🥺
+</p>
+<p> i know you are the best friend in the world for me</p>
+</p><p> And our Krishn jii may always give you a lot of happiness and joy in life!</p>
+
+<h2>Love You Forever & Ever 💖</h2>
+
+<p>
+<h1>Happy Birthday Babe💞</h1><br>
+From your forever person,<br>
+Sreeja 💕
+</p>
+
+</div>
+
+<script>
+
+/* Floating Hearts */
+for(let i=0; i<25; i++){
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "💖";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+  document.body.appendChild(heart);
+}
+
+/* Twinkling Sparkles */
+for(let i=0; i<40; i++){
+  let sparkle = document.createElement("div");
+  sparkle.className = "sparkle";
+  sparkle.style.left = Math.random() * 100 + "vw";
+  sparkle.style.top = Math.random() * 100 + "vh";
+  document.body.appendChild(sparkle);
+}
+
+</script>
+
+</body>
+</html>
